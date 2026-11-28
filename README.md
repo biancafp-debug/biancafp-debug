@@ -7,6 +7,8 @@
 
 🎮 Game Development | Web Development | Software Engineering
 
+🔥 GOAL: 1 month of coding 
+
 ## Projects 🌟🔦
 
 Currently, I’m working on a personal project in Python that blends my passions for coding/developing and reading. I have a considerable collection of books, and this made me come to the realisation that I could manage my little home library more efficiently.
