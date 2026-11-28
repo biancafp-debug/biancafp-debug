@@ -21,3 +21,8 @@ Designing and building my own book management system allows me to implement all 
 * Python
 * HTML
 * CSS
+* Java
+* PHP
+* SQL | DDL 
+* Object Oriented Programming
+* Relational Databases
