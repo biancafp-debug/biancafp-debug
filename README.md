@@ -7,7 +7,7 @@
 
 🎮 Game Development | Web Development | Software Engineering
 
-🔥 GOAL: 1 month of coding 
+🔥 GOAL: 1 month of coding (1st Dec - 31st Dec)
 
 ## Projects 🌟🔦
 
