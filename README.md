@@ -15,7 +15,12 @@ Currently, I’m working on a personal project in Python that blends my passions
 
 Designing and building my own book management system allows me to implement all of the functional requirements that I personally need, whereas if I were to use another platform already built, those needs would not be met. Therefore. the idea to create my own little digital library. 
 
-## Skills ✨🎯
+## Programming Languages ✨🎯
 
-[![My Skills](https://skillicons.dev/icons?i=python,html,css,js,java,php,sql)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=py,html,css,js,java,php,mysql)](https://skillicons.dev)
+
+## Development Tools 💻💡
+
+[![My Skills](https://skillicons.dev/icons?i=vscode,idea,git,github,docker)](https://skillicons.dev)
+
 
