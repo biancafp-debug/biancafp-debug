@@ -17,12 +17,5 @@ Designing and building my own book management system allows me to implement all 
 
 ## Skills ✨🎯
 
-* JavaScript
-* Python
-* HTML
-* CSS
-* Java
-* PHP
-* SQL | DDL 
-* Object Oriented Programming
-* Relational Databases
+[![My Skills](https://skillicons.dev/icons?i=python,html,css,js,java,php,sql)](https://skillicons.dev)
+
